@@ -1,1 +1,1 @@
-[LINK](TS - Capability - Pattern Name - Patter ID)
+[Link Text](TS - Capability - Pattern Name - Patter ID)
