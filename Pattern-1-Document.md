@@ -1,1 +1,1 @@
-[Pattern1](../TS - Capability - Pattern Name - Patter ID)
+[Pattern1](../reeyabansalmr/Pattern-Documents/TS - Capability - Pattern Name - Patter ID)
