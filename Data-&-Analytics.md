@@ -1,0 +1,1 @@
+This page contains patterns from Data & Analytics
